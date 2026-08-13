@@ -1,0 +1,54 @@
+name: 🐛 Algo no funciona
+description: Vencia hace algo raro, da un error, o no hace lo que esperabas.
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por tomarte el rato de contarlo. Cuanto más concreto, antes se arregla.
+
+        **No pegues aquí una factura tuya real** ni datos de tus proveedores: este
+        repositorio es público y lo puede leer cualquiera. Si el problema es con una
+        factura concreta, descríbela (por ejemplo: «un PDF escaneado de 3 páginas»)
+        sin adjuntarla.
+
+  - type: textarea
+    id: que-pasa
+    attributes:
+      label: ¿Qué ha pasado?
+      description: Qué hiciste, qué esperabas que ocurriera y qué ocurrió en su lugar.
+      placeholder: |
+        Subí una foto de una factura y, al confirmarla, el total salía en blanco.
+        Esperaba que lo rellenara como con las demás.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Vencia
+      description: Está abajo del todo en la propia aplicación.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Versión de Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - Otra / no lo sé
+    validations:
+      required: true
+
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro de la aplicación (opcional, pero ayuda mucho)
+      description: >-
+        Si la aplicación falló, el motivo suele estar aquí:
+        `%APPDATA%\Vencia\data\audit.log`. Pega las últimas líneas.
+        **Repásalas antes**: si aparece algún dato tuyo, bórralo.
+      render: text

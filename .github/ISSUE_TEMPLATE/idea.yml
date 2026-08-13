@@ -1,0 +1,36 @@
+name: 💡 Echo algo en falta
+description: Una funcionalidad que te haría falta, o algo que se podría hacer mejor.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Las mejores ideas vienen de quien usa la aplicación a diario. Cuéntala aunque
+        te parezca pequeña.
+
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué problema tienes hoy?
+      description: >-
+        Cuenta la situación real, no la solución. Es más útil «pierdo media hora al
+        trimestre cuadrando el IVA a mano» que «añade un botón de exportar».
+      placeholder: |
+        Llevo dos negocios y cada trimestre tengo que sumar el IVA de los dos por
+        separado y juntarlo en una hoja aparte.
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Cómo lo resolverías? (opcional)
+      description: Si ya tienes una idea de cómo debería funcionar, cuéntala.
+
+  - type: checkboxes
+    id: contexto
+    attributes:
+      label: Para hacerme una idea de tu caso
+      options:
+        - label: Lo usaría para varios negocios o clientes (asesoría, gestoría…)
+        - label: Soy autónomo y llevo solo mis propias facturas

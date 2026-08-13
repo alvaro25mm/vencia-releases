@@ -1,0 +1,16 @@
+# Sin esto, GitHub ofrece un "issue en blanco" que es por donde entra casi todo
+# el spam automático y los reportes de una línea sin datos.
+blank_issues_enabled: false
+
+contact_links:
+  - name: 🔒 He encontrado un problema de seguridad
+    url: https://github.com/alvaro25mm/vencia-releases/security/advisories/new
+    about: >-
+      No lo abras como issue público. Usa el reporte privado: solo lo vemos tú y yo
+      hasta que esté corregido.
+
+  - name: 💬 No uso GitHub / prefiero escribir sin cuenta
+    url: https://vencia.netlify.app/#contacto
+    about: >-
+      Escríbeme desde el formulario de la web. Sirve igual para contar un problema,
+      pedir algo o que te avise de novedades.
