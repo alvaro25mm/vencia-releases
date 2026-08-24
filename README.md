@@ -8,6 +8,8 @@
 
 Más información, capturas y cómo funciona: **[vencia.netlify.app](https://vencia.netlify.app)**
 
+Cómo se usa, paso a paso: **[la guía de uso](https://vencia.netlify.app/manual)**
+
 > Windows mostrará un aviso azul de SmartScreen la primera vez. Es normal en programas nuevos que aún no han acumulado reputación: pulsa **«Más información»** y luego **«Ejecutar de todas formas»**. Está explicado con capturas en la web.
 
 ---
