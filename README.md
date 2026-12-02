@@ -16,7 +16,7 @@ Cómo se usa, paso a paso: **[la guía de uso](https://vencia.netlify.app/manual
 
 ### ¿Qué es este repositorio?
 
-Solo los instaladores. **Aquí no hay código fuente**: Vencia es software gratuito pero de código cerrado, y su código vive en un repositorio privado. Este existe para que cualquiera pueda descargarse la aplicación sin necesitar una cuenta de GitHub, y para recoger los avisos de fallos.
+Vencia es software propietario de distribución gratuita. Condiciones de uso: [Aviso legal](https://vencia.netlify.app/eula.html) · Política de privacidad: [vencia.netlify.app/privacy.html](https://vencia.netlify.app/privacy.html). Incluye componentes de terceros con sus propias licencias (ver `THIRD_PARTY_NOTICES.txt`, dentro de la aplicación).
 
 ### ¿Algo no funciona? ¿Echas algo en falta?
 
